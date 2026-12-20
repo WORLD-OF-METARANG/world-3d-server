@@ -1,15 +1,18 @@
 <!-- METARANG-7LANG-HEADER-START -->
-<div dir="ltr" lang="en-US" itemscope itemtype="https://schema.org/SoftwareSourceCode">
+<!-- METARANG-DOC-REV: 2026-12-20T20:32:07Z | c0ed0af27921 -->
+<div itemscope itemtype="https://schema.org/SoftwareSourceCode">
   <meta itemprop="name" content="WORLD-OF-METARANG / world-3d-server" />
   <meta itemprop="codeRepository" content="https://github.com/WORLD-OF-METARANG/world-3d-server" />
   <meta itemprop="programmingLanguage" content="Node.js 22 ESM, gRPC/Protobuf, WebSocket, MongoDB 8, Envoy 1.32.2, Nginx, Unity Linux DGS" />
   <meta itemprop="version" content="AUDIT-v2026.12.19-R3" />
   <meta itemprop="inLanguage" content="en-US" />
+</div>
 
 ![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![40-Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
 
 **Official Languages (7/7):** [English](https://github.com/WORLD-OF-METARANG/world-3d-server/blob/main/README.md) · [فارسی](https://github.com/WORLD-OF-METARANG/world-3d-server/blob/main/docs/i18n/README.fa.md) · [العربية](https://github.com/WORLD-OF-METARANG/world-3d-server/blob/main/docs/i18n/README.ar.md) · [Русский](https://github.com/WORLD-OF-METARANG/world-3d-server/blob/main/docs/i18n/README.ru.md) · [简体中文](https://github.com/WORLD-OF-METARANG/world-3d-server/blob/main/docs/i18n/README.zh.md) · [Türkçe](https://github.com/WORLD-OF-METARANG/world-3d-server/blob/main/docs/i18n/README.tr.md) · [日本語](https://github.com/WORLD-OF-METARANG/world-3d-server/blob/main/docs/i18n/README.ja.md)
-> **Governance Role (`3d-spatial-unity` · `REPO-029`):** Production monorepo for the **World of MetaRang** 3D Metaverse backend (**Node.js `22.22.3` ESM**, `53,392` non-test LOC across `211` modules, **`785`** indexed symbols). Integrates native gRPC (`@grpc/grpc-js`), bidirectional gRPC realtime streaming (`RealtimeStreamService.Open`), WebSocket gameplay routing, Dedicated Linux Game Server allocation & warm-pool keep-alive (`gameServerControl`), `RS256` JWT + `/.well-known/jwks.json`, `AES-256-GCM` encrypted `sso-core`/microservice OAuth bridging, Envoy `1.32.2` gRPC-Web & Nginx Brotli WebGL serving, and a 77-module **Voice V4–V8 + Directional Routing + NPC Voice Publisher (`metaverse.voice.npc.v1.VoiceNpcPublisher`)** runtime.
+
+> **Architectural Role (`3d-spatial-unity` · `REPO-029`):** Production monorepo for the Metaverse backend, realtime services, Dedicated Game Server build, infrastructure configuration, deployment contract, voice runtime, recording services, and operational documentation.
 <!-- METARANG-7LANG-HEADER-END -->
 
 # `WORLD-OF-METARANG / world-3d-server` (Production 3D Metaverse gRPC, Realtime, Voice V8 & Dedicated Server Control Plane)
@@ -231,5 +234,3 @@ Every engineering or documentation change across the 40-repository **World of Me
 - **Vault 3 (`repo-topology`):** `topology/agents-guides/world-3d-server.GEMINI.md` (mirrored to root `GEMINI.md`)
 - **Vault 4 (`executive-specs`):** `architecture/dossiers/3d-spatial-unity/world-3d-server-charter.md`
 - **Vault 5 (`metarang-media`):** `geo-dossiers/world-3d-server.md` (`Schema.org/SoftwareSourceCode`)
-
-</div>
